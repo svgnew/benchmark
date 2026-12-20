@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#ffffff"/>
+  <rect x="36" y="36" width="440" height="440" rx="24" fill="#f8fafc" stroke="#cbd5e1" stroke-width="4"/>
+  <rect x="64" y="68" width="112" height="28" rx="14" fill="#0f766e"/>
+  <text x="120" y="87" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">VECTORBENCH</text>
+  <text x="64" y="156" font-family="Helvetica, Arial, sans-serif" font-size="48" font-weight="700" fill="#0f172a">Crisp Type</text>
+  <text x="64" y="200" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#334155">Scale: 0 - 5 km · $0.01/img</text>
+  <line x1="64" y1="226" x2="448" y2="226" stroke="#cbd5e1" stroke-width="3"/>
+  <text x="64" y="264" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#1e293b">Small labels: A1, B2, C3 — 100% vector fidelity.</text>
+  <text x="64" y="294" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#475569">Thin glyphs: il1I|0O8B · 1007 Chestnut St, Newton, MA</text>
+  <text x="64" y="324" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#64748b">Micro caption: 0.41s median CPU · DINOv2 + LPIPS + SSIM</text>
+  <rect x="64" y="366" width="384" height="64" rx="12" fill="#0f172a"/>
+  <text x="256" y="406" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#34d399" text-anchor="middle">svg.new · Clean Paths</text>
+</svg>

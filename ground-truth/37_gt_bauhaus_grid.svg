@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="#f5f0e6"/>
+  <rect x="64" y="64" width="224" height="224" fill="#e63946"/>
+  <circle cx="176" cy="176" r="76" fill="#f5f0e6"/>
+  <rect x="288" y="64" width="224" height="224" fill="#1d3557"/>
+  <polygon points="288,288 512,64 512,288" fill="#f4a261"/>
+  <rect x="512" y="64" width="224" height="224" fill="#2a9d8f"/>
+  <path d="M512,288 A224,224 0 0,1 736,64 L736,288 Z" fill="#e9c46a"/>
+  <rect x="736" y="64" width="224" height="224" fill="#111827"/>
+  <circle cx="848" cy="176" r="90" fill="#e63946"/>
+  <circle cx="848" cy="176" r="42" fill="#f5f0e6"/>
+
+  <rect x="64" y="288" width="224" height="224" fill="#e9c46a"/>
+  <polygon points="64,288 288,288 176,512" fill="#1d3557"/>
+  <rect x="288" y="288" width="448" height="224" fill="#f5f0e6" stroke="#111827" stroke-width="10"/>
+  <circle cx="400" cy="400" r="82" fill="#2a9d8f"/>
+  <circle cx="624" cy="400" r="82" fill="#e63946"/>
+  <rect x="400" y="376" width="224" height="48" fill="#111827"/>
+  <rect x="736" y="288" width="224" height="224" fill="#1d3557"/>
+  <path d="M736,288 A224,224 0 0,0 960,512 L736,512 Z" fill="#f4a261"/>
+
+  <rect x="64" y="512" width="224" height="448" fill="#111827"/>
+  <circle cx="176" cy="624" r="72" fill="#e9c46a"/>
+  <circle cx="176" cy="848" r="72" fill="#2a9d8f"/>
+  <rect x="288" y="512" width="224" height="224" fill="#e63946"/>
+  <polygon points="288,512 512,512 288,736" fill="#1d3557"/>
+  <rect x="512" y="512" width="224" height="224" fill="#f4a261"/>
+  <circle cx="624" cy="624" r="88" fill="#111827"/>
+  <circle cx="624" cy="624" r="44" fill="#e9c46a"/>
+  <rect x="736" y="512" width="224" height="224" fill="#2a9d8f"/>
+  <polygon points="736,736 848,512 960,736" fill="#f5f0e6"/>
+
+  <rect x="288" y="736" width="448" height="224" fill="#1d3557"/>
+  <rect x="336" y="784" width="352" height="40" fill="#e9c46a"/>
+  <rect x="336" y="844" width="260" height="40" fill="#e63946"/>
+  <rect x="336" y="904" width="180" height="24" fill="#f5f0e6"/>
+  <rect x="736" y="736" width="224" height="224" fill="#e63946"/>
+  <path d="M736,960 A224,224 0 0,1 960,736 L960,960 Z" fill="#111827"/>
+</svg>

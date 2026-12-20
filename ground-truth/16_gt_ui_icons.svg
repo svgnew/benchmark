@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#ffffff"/>
+  <!-- Search icon -->
+  <circle cx="140" cy="140" r="56" fill="none" stroke="#1e293b" stroke-width="18"/>
+  <line x1="180" y1="180" x2="226" y2="226" stroke="#1e293b" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="140" cy="140" r="24" fill="#38bdf8"/>
+  <!-- Lock icon -->
+  <rect x="302" y="138" width="128" height="96" rx="16" fill="#4f46e5"/>
+  <path d="M326 138 V108 A40 40 0 0 1 406 108 V138" fill="none" stroke="#1e293b" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="366" cy="178" r="14" fill="#ffffff"/>
+  <rect x="360" y="184" width="12" height="24" rx="5" fill="#ffffff"/>
+  <!-- Lightning badge -->
+  <circle cx="152" cy="366" r="76" fill="#fef3c7" stroke="#f59e0b" stroke-width="12"/>
+  <polygon points="164,312 118,374 152,374 140,420 188,356 154,356" fill="#d97706"/>
+  <!-- Check shield -->
+  <path d="M366 292 L434 318 V372 C434 416 404 446 366 460 C328 446 298 416 298 372 V318 Z" fill="#10b981"/>
+  <polyline points="334,376 356,398 402,350" fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
